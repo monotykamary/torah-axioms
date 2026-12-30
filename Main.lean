@@ -10,7 +10,7 @@ def totalCitations : Nat :=
 
 def main : IO Unit := do
   IO.println "=================================================================="
-  IO.println "TorahAxioms — Deep Lean 4.34 Formalization"
+  IO.println "TorahAxioms — Deep Lean 4.37.1 Formalization"
   IO.println "  *The Indisputable Truth* (Book pp. 1-218)"
   IO.println "  Cross-referenced with Live Sefaria Torah, Talmud, Midrash & Rambam"
   IO.println "=================================================================="

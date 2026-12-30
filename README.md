@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/monotykamary/torah-axioms/actions/workflows/lean.yml"><img src="https://img.shields.io/badge/Lean%204-v4.34.0-7ee0b5?style=flat-square&logo=lean&logoColor=07101c" alt="Lean 4.34.0" /></a>
+  <a href="https://github.com/monotykamary/torah-axioms/actions/workflows/lean.yml"><img src="https://img.shields.io/badge/Lean%204-v4.37.1-7ee0b5?style=flat-square&logo=lean&logoColor=07101c" alt="Lean 4.37.1" /></a>
   <img src="https://img.shields.io/badge/Theorems-525%20QED-f2c57c?style=flat-square" alt="525 Theorems" />
   <img src="https://img.shields.io/badge/sorry%20%2F%20custom%20axioms-0-7ee0b5?style=flat-square" alt="Zero sorry, zero custom axioms" />
   <img src="https://img.shields.io/badge/Mathlib-Zero%20Deps-8ecae6?style=flat-square" alt="Zero Mathlib Dependencies" />
@@ -13,7 +13,7 @@
 
 # torah-axioms
 
-A pure **Lean 4.34** formalization exploring the **enduring truths, legal structures, ethical invariants, and philosophical architectures** that persist across the **Written Torah**, the **Mishnah & Babylonian Talmud**, **Maimonides (*Rambam*)**, and ***The Indisputable Truth*** (Emet Press, Book pp. 1–218).
+A pure **Lean 4.37.1** formalization exploring the **enduring truths, legal structures, ethical invariants, and philosophical architectures** that persist across the **Written Torah**, the **Mishnah & Babylonian Talmud**, **Maimonides (*Rambam*)**, and ***The Indisputable Truth*** (Emet Press, Book pp. 1–218).
 
 > **Ethos:** This project is not polemics and is not trying to "prove anyone wrong." In the spirit of classical *talmud Torah*—rigorous inquiry (*kushya*), isolating exact premises, and preserving principled disagreement (*machloket*) side by side—it asks: *what truths have survived 3,000+ years of Jewish thought, what axioms make each argument hold, and how do modern summaries connect back to the primary texts?*
 
@@ -85,7 +85,7 @@ Read the full thematic synthesis of the **7 enduring truths** in [**GUIDE.md**](
 
 ## Quickstart & Local Verification
 
-Requires only Lean 4 via [elan](https://github.com/leanprover/elan) (the repo pins `leanprover/lean4:v4.34.0` in [`lean-toolchain`](lean-toolchain) and has zero external package dependencies):
+Requires only Lean 4 via [elan](https://github.com/leanprover/elan) (the repo pins `leanprover/lean4:v4.37.1` in [`lean-toolchain`](lean-toolchain) and has zero external package dependencies):
 
 ```sh
 git clone https://github.com/monotykamary/torah-axioms.git
@@ -99,7 +99,7 @@ Expected output of `lake exe torah-axioms`:
 
 ```text
 ==================================================================
-TorahAxioms — Deep Lean 4.34 Formalization
+TorahAxioms — Deep Lean 4.37.1 Formalization
   *The Indisputable Truth* (Book pp. 1-218)
   Cross-referenced with Live Sefaria Torah, Talmud, Midrash & Rambam
 ==================================================================

@@ -1,6 +1,6 @@
 # TorahAxioms — Reader's Companion Guide
 
-A machine-verified Lean 4.34 exploration of *The Indisputable Truth* (Emet Press, Jan 2024 PDF, Book pp. 1–218), cross-referenced directly with live **Sefaria** primary texts from the **Written Torah**, **Mishnah & Babylonian Talmud**, **Midrash**, and **classical Jewish philosophy** (Rambam, Ramban, Judah Halevi's *Kuzari*, Ramchal, Rashi, R. Samson Raphael Hirsch, R. Eliyahu Dessler, and the Chofetz Chaim).
+A machine-verified Lean 4.37.1 exploration of *The Indisputable Truth* (Emet Press, Jan 2024 PDF, Book pp. 1–218), cross-referenced directly with live **Sefaria** primary texts from the **Written Torah**, **Mishnah & Babylonian Talmud**, **Midrash**, and **classical Jewish philosophy** (Rambam, Ramban, Judah Halevi's *Kuzari*, Ramchal, Rashi, R. Samson Raphael Hirsch, R. Eliyahu Dessler, and the Chofetz Chaim).
 
 > **Ethos:** This project is not an attempt to win debates or disprove anyone. It is an honest, respectful quest to uncover the **enduring truths, legal structures, ethical invariants, and philosophical architectures** that have persisted across millennia—and to show clearly which insights are pure deductive/structural invariants, which are halakhic frameworks, which are ethical wisdom, and which rest on empirical or historical premises.
 
@@ -8,7 +8,7 @@ A machine-verified Lean 4.34 exploration of *The Indisputable Truth* (Emet Press
 
 ## Verified Snapshot
 
-* **Lean Version:** Lean 4.34.0 (`Init` core only — zero Mathlib dependencies)
+* **Lean Version:** Lean 4.37.1 (`Init` core only — zero Mathlib dependencies)
 * **Scale:** **19 Lean files · 14,285 LOC · 525 proven theorems**
 * **Purity:** **0 `sorry` · 0 custom `axiom` · 0 `admit` · 0 `unsafe` · 0 `native_decide`** (audited via `Audit.lean` `#print axioms`)
 * **Catalog:** **93 topical entries · 301 primary citations**

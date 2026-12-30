@@ -1,201 +1,370 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 540" width="1280" height="540" role="img" aria-label="TorahAxioms Architecture: Primary Sefaria Sources to Formal Lean 4 Modules to Kernel Verification">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 620" width="1280" height="620" role="img" aria-label="torah-axioms 3D isometric verification architecture">
   <defs>
-    <linearGradient id="archBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#07111d"/>
-      <stop offset="100%" stop-color="#0d1d2e"/>
+    <linearGradient id="studioBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06090f"/>
+      <stop offset="50%" stop-color="#0b111c"/>
+      <stop offset="100%" stop-color="#070c14"/>
     </linearGradient>
-    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="2.5" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
+    <radialGradient id="topSpot" cx="52%" cy="18%" r="65%">
+      <stop offset="0%" stop-color="#f2c57c" stop-opacity="0.11"/>
+      <stop offset="55%" stop-color="#3b82f6" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#06090f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="emeraldGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6ee7b7" stop-opacity="0.34"/>
+      <stop offset="60%" stop-color="#10b981" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#06090f" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="brassTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5d9a6"/>
+      <stop offset="55%" stop-color="#cfa057"/>
+      <stop offset="100%" stop-color="#9e7234"/>
+    </linearGradient>
+    <linearGradient id="brassLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8b622b"/>
+      <stop offset="100%" stop-color="#4e3514"/>
+    </linearGradient>
+    <linearGradient id="brassRight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#b58643"/>
+      <stop offset="100%" stop-color="#6b4a1e"/>
+    </linearGradient>
+
+    <linearGradient id="slateTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#293b52"/>
+      <stop offset="100%" stop-color="#172334"/>
+    </linearGradient>
+    <linearGradient id="slateLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#131e2c"/>
+      <stop offset="100%" stop-color="#0a1019"/>
+    </linearGradient>
+    <linearGradient id="slateRight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e2e42"/>
+      <stop offset="100%" stop-color="#101a27"/>
+    </linearGradient>
+
+    <linearGradient id="sapphireTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5da9cc"/>
+      <stop offset="100%" stop-color="#265470"/>
+    </linearGradient>
+    <linearGradient id="sapphireLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e4259"/>
+      <stop offset="100%" stop-color="#0e2230"/>
+    </linearGradient>
+    <linearGradient id="sapphireRight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#356f91"/>
+      <stop offset="100%" stop-color="#193b52"/>
+    </linearGradient>
+
+    <linearGradient id="jadeTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#86efac"/>
+      <stop offset="100%" stop-color="#228661"/>
+    </linearGradient>
+    <linearGradient id="jadeLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#176148"/>
+      <stop offset="100%" stop-color="#0a2e23"/>
+    </linearGradient>
+    <linearGradient id="jadeRight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2c9c73"/>
+      <stop offset="100%" stop-color="#134d39"/>
+    </linearGradient>
+
+    <linearGradient id="amberTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f6bd84"/>
+      <stop offset="100%" stop-color="#b86b35"/>
+    </linearGradient>
+    <linearGradient id="amberLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7c4520"/>
+      <stop offset="100%" stop-color="#40210d"/>
+    </linearGradient>
+    <linearGradient id="amberRight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a85f2c"/>
+      <stop offset="100%" stop-color="#5e3215"/>
+    </linearGradient>
+
+    <filter id="aoBlur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8"/>
     </filter>
-    <clipPath id="archClip">
-      <rect width="1280" height="540" rx="18"/>
-    </clipPath>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="frameClip"><rect width="1280" height="620" rx="18"/></clipPath>
   </defs>
 
-  <g clip-path="url(#archClip)">
-    <rect width="1280" height="540" fill="url(#archBg)"/>
+  <g clip-path="url(#frameClip)">
+    <rect width="1280" height="620" fill="url(#studioBg)"/>
+    <rect width="1280" height="620" fill="url(#topSpot)"/>
 
-    <!-- Header bar -->
-    <text x="36" y="42" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700" fill="#fae2b4">Verification Architecture &amp; Cross-Reference Pipeline</text>
-    <text x="36" y="64" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="12" fill="#8ea3ba">Pinned Sefaria Primary Texts  →  19 Pure Lean 4.34 Modules  →  Epistemic Kernel  →  Zero-Axiom QED Audit</text>
-    <line x1="36" y1="80" x2="1244" y2="80" stroke="#f2c57c" stroke-opacity="0.2" stroke-width="1"/>
-
-    <!-- Animated connecting pipelines between columns -->
-    <g fill="none" stroke-width="1.6" stroke-dasharray="5 5" opacity="0.65">
-      <!-- Col 1 -> Col 2 -->
-      <path id="p1" d="M 278 165 C 312 165, 312 155, 344 155" stroke="#f2c57c"/>
-      <path id="p2" d="M 278 245 C 312 245, 312 240, 344 240" stroke="#8ecae6"/>
-      <path id="p3" d="M 278 325 C 312 325, 312 330, 344 330" stroke="#b5d99c"/>
-      <path id="p4" d="M 278 405 C 312 405, 312 420, 344 420" stroke="#f4a261"/>
-
-      <!-- Col 2 -> Col 3 -->
-      <path id="p5" d="M 656 155 C 690 155, 690 215, 722 215" stroke="#f2c57c"/>
-      <path id="p6" d="M 656 240 C 690 240, 690 265, 722 265" stroke="#8ecae6"/>
-      <path id="p7" d="M 656 330 C 690 330, 690 325, 722 325" stroke="#b5d99c"/>
-      <path id="p8" d="M 656 420 C 690 420, 690 385, 722 385" stroke="#f4a261"/>
-
-      <!-- Col 3 -> Col 4 -->
-      <path id="p9" d="M 944 245 C 974 245, 974 245, 1004 245" stroke="#7ee0b5"/>
-      <path id="p10" d="M 944 345 C 974 345, 974 345, 1004 345" stroke="#7ee0b5"/>
+    <!-- Subtle perspective floor grid -->
+    <g stroke="#f2c57c" stroke-opacity="0.045" stroke-width="1">
+      <line x1="433.9" y1="32.0" x2="21.7" y2="270.0"/>
+      <line x1="481.7" y1="59.6" x2="69.5" y2="297.6"/>
+      <line x1="529.6" y1="87.3" x2="117.4" y2="325.2"/>
+      <line x1="577.4" y1="114.9" x2="165.2" y2="352.9"/>
+      <line x1="625.3" y1="142.5" x2="213.0" y2="380.5"/>
+      <line x1="673.1" y1="170.1" x2="260.9" y2="408.1"/>
+      <line x1="721.0" y1="197.8" x2="308.7" y2="435.8"/>
+      <line x1="768.8" y1="225.4" x2="356.6" y2="463.4"/>
+      <line x1="816.7" y1="253.0" x2="404.4" y2="491.0"/>
+      <line x1="864.5" y1="280.6" x2="452.3" y2="518.6"/>
+      <line x1="912.4" y1="308.2" x2="500.1" y2="546.2"/>
+      <line x1="960.2" y1="335.9" x2="548.0" y2="573.9"/>
+      <line x1="1008.1" y1="363.5" x2="595.8" y2="601.5"/>
+      <line x1="1055.9" y1="391.1" x2="643.7" y2="629.1"/>
+      <line x1="1103.8" y1="418.8" x2="691.5" y2="656.8"/>
+      <line x1="1151.6" y1="446.4" x2="739.4" y2="684.4"/>
+      <line x1="1199.5" y1="474.0" x2="787.2" y2="712.0"/>
+      <line x1="1247.3" y1="501.6" x2="835.1" y2="739.6"/>
+      <line x1="1295.1" y1="529.2" x2="882.9" y2="767.2"/>
+      <line x1="1343.0" y1="556.9" x2="930.8" y2="794.9"/>
+      <line x1="1390.8" y1="584.5" x2="978.6" y2="822.5"/>
+      <line x1="1438.7" y1="612.1" x2="1026.5" y2="850.1"/>
+      <line x1="1486.5" y1="639.8" x2="1074.3" y2="877.7"/>
+      <line x1="448.6" y1="23.5" x2="1479.2" y2="618.5"/>
+      <line x1="400.8" y1="51.1" x2="1431.3" y2="646.1"/>
+      <line x1="352.9" y1="78.8" x2="1383.5" y2="673.8"/>
+      <line x1="305.1" y1="106.4" x2="1335.6" y2="701.4"/>
+      <line x1="257.2" y1="134.0" x2="1287.8" y2="729.0"/>
+      <line x1="209.4" y1="161.6" x2="1239.9" y2="756.6"/>
+      <line x1="161.5" y1="189.3" x2="1192.1" y2="784.2"/>
+      <line x1="113.7" y1="216.9" x2="1144.2" y2="811.9"/>
+      <line x1="65.8" y1="244.5" x2="1096.4" y2="839.5"/>
+      <line x1="18.0" y1="272.1" x2="1048.5" y2="867.1"/>
+      <line x1="-29.9" y1="299.8" x2="1000.7" y2="894.7"/>
+      <line x1="-77.7" y1="327.4" x2="952.9" y2="922.4"/>
+      <line x1="-125.6" y1="355.0" x2="905.0" y2="950.0"/>
     </g>
 
-    <!-- Traveling luminous particles along pipelines -->
+    <text x="44" y="48" font-family="Georgia, 'Palatino Linotype', serif" font-size="25" font-weight="700" fill="#f6e3bf" letter-spacing="0.2">Verification Architecture</text>
+    <text x="44" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" fill="#8b9db5">From live Sefaria primary texts through 19 pure Lean 4.37.1 modules to a zero-axiom kernel proof</text>
+    <line x1="44" y1="88" x2="1236" y2="88" stroke="#f2c57c" stroke-opacity="0.16" stroke-width="1"/>
+
+<polygon points="176.0,342.0 255.7,388.0 176.0,434.0 96.3,388.0" fill="#000000" fill-opacity="0.52" filter="url(#aoBlur)"/>
+<g>
+  <polygon points="96.3,372.0 176.0,418.0 176.0,428.0 96.3,382.0" fill="url(#slateLeft)"/>
+  <polygon points="255.7,372.0 176.0,418.0 176.0,428.0 255.7,382.0" fill="url(#slateRight)"/>
+  <polygon points="176.0,326.0 255.7,372.0 176.0,418.0 96.3,372.0" fill="url(#slateTop)"/>
+  <polyline points="96.3,372.0 176.0,326.0 255.7,372.0" fill="none" stroke="#f2c57c" stroke-opacity="0.28" stroke-width="1.1"/>
+  <polyline points="96.3,372.0 176.0,418.0 255.7,372.0" fill="none" stroke="#f2c57c" stroke-opacity="0.53" stroke-width="1.25"/>
+  <line x1="176.0" y1="418.0" x2="176.0" y2="428.0" stroke="#f2c57c" stroke-opacity="0.20" stroke-width="1.0"/>
+</g>
+<g opacity="0.95">
+  <polygon points="110.2,351.0 176.0,389.0 176.0,404.0 110.2,366.0" fill="url(#amberLeft)"/>
+  <polygon points="241.8,351.0 176.0,389.0 176.0,404.0 241.8,366.0" fill="url(#amberRight)"/>
+  <polygon points="176.0,313.0 241.8,351.0 176.0,389.0 110.2,351.0" fill="url(#amberTop)"/>
+  <polyline points="110.2,351.0 176.0,313.0 241.8,351.0" fill="none" stroke="#fbd1b0" stroke-opacity="0.55" stroke-width="1.1"/>
+  <polyline points="110.2,351.0 176.0,389.0 241.8,351.0" fill="none" stroke="#fbd1b0" stroke-opacity="0.80" stroke-width="1.25"/>
+  <line x1="176.0" y1="389.0" x2="176.0" y2="404.0" stroke="#fbd1b0" stroke-opacity="0.39" stroke-width="1.0"/>
+</g>
+<g opacity="0.95">
+  <polygon points="110.2,329.0 176.0,367.0 176.0,382.0 110.2,344.0" fill="url(#jadeLeft)"/>
+  <polygon points="241.8,329.0 176.0,367.0 176.0,382.0 241.8,344.0" fill="url(#jadeRight)"/>
+  <polygon points="176.0,291.0 241.8,329.0 176.0,367.0 110.2,329.0" fill="url(#jadeTop)"/>
+  <polyline points="110.2,329.0 176.0,291.0 241.8,329.0" fill="none" stroke="#bbf7d0" stroke-opacity="0.55" stroke-width="1.1"/>
+  <polyline points="110.2,329.0 176.0,367.0 241.8,329.0" fill="none" stroke="#bbf7d0" stroke-opacity="0.80" stroke-width="1.25"/>
+  <line x1="176.0" y1="367.0" x2="176.0" y2="382.0" stroke="#bbf7d0" stroke-opacity="0.39" stroke-width="1.0"/>
+</g>
+<g opacity="0.95">
+  <polygon points="110.2,307.0 176.0,345.0 176.0,360.0 110.2,322.0" fill="url(#sapphireLeft)"/>
+  <polygon points="241.8,307.0 176.0,345.0 176.0,360.0 241.8,322.0" fill="url(#sapphireRight)"/>
+  <polygon points="176.0,269.0 241.8,307.0 176.0,345.0 110.2,307.0" fill="url(#sapphireTop)"/>
+  <polyline points="110.2,307.0 176.0,269.0 241.8,307.0" fill="none" stroke="#bae6fd" stroke-opacity="0.55" stroke-width="1.1"/>
+  <polyline points="110.2,307.0 176.0,345.0 241.8,307.0" fill="none" stroke="#bae6fd" stroke-opacity="0.80" stroke-width="1.25"/>
+  <line x1="176.0" y1="345.0" x2="176.0" y2="360.0" stroke="#bae6fd" stroke-opacity="0.39" stroke-width="1.0"/>
+</g>
+<g opacity="0.95">
+  <polygon points="110.2,283.0 176.0,321.0 176.0,338.0 110.2,300.0" fill="url(#brassLeft)"/>
+  <polygon points="241.8,283.0 176.0,321.0 176.0,338.0 241.8,300.0" fill="url(#brassRight)"/>
+  <polygon points="176.0,245.0 241.8,283.0 176.0,321.0 110.2,283.0" fill="url(#brassTop)"/>
+  <polyline points="110.2,283.0 176.0,245.0 241.8,283.0" fill="none" stroke="#fef3c7" stroke-opacity="0.55" stroke-width="1.1"/>
+  <polyline points="110.2,283.0 176.0,321.0 241.8,283.0" fill="none" stroke="#fef3c7" stroke-opacity="0.80" stroke-width="1.25"/>
+  <line x1="176.0" y1="321.0" x2="176.0" y2="338.0" stroke="#fef3c7" stroke-opacity="0.39" stroke-width="1.0"/>
+</g>
+
+    <text x="176" y="132" text-anchor="middle" font-family="'SF Mono', ui-monospace, monospace" font-size="11" font-weight="700" fill="#f2c57c" letter-spacing="1.4">01 · PRIMARY CORPUS</text>
+    <text x="176" y="152" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#f6e3bf">69 Sefaria Passages</text>
+    <g transform="translate(52, 476)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#9fb3c8">
+      <circle cx="8" cy="-4" r="3.5" fill="#f2c57c"/><text x="20" y="0"><tspan fill="#f6e3bf" font-weight="600">Written Torah</tspan> · 25 texts</text>
+      <circle cx="8" cy="18" r="3.5" fill="#5da9cc"/><text x="20" y="22"><tspan fill="#cdebf7" font-weight="600">Mishnah &amp; Bavli</tspan> · 36 texts</text>
+      <circle cx="8" cy="40" r="3.5" fill="#6ee7b7"/><text x="20" y="44"><tspan fill="#dcfce7" font-weight="600">Midrash &amp; Rambam</tspan> · 8 texts</text>
+      <circle cx="8" cy="62" r="3.5" fill="#f4a261"/><text x="20" y="66"><tspan fill="#fed7aa" font-weight="600">Book pp. 1–218</tspan> · 7 audits</text>
+    </g>
+
+<polygon points="478.0,342.0 566.3,393.0 478.0,444.0 389.7,393.0" fill="#000000" fill-opacity="0.52" filter="url(#aoBlur)"/>
+<g>
+  <polygon points="389.7,377.0 478.0,428.0 478.0,438.0 389.7,387.0" fill="url(#slateLeft)"/>
+  <polygon points="566.3,377.0 478.0,428.0 478.0,438.0 566.3,387.0" fill="url(#slateRight)"/>
+  <polygon points="478.0,326.0 566.3,377.0 478.0,428.0 389.7,377.0" fill="url(#slateTop)"/>
+  <polyline points="389.7,377.0 478.0,326.0 566.3,377.0" fill="none" stroke="#8ecae6" stroke-opacity="0.30" stroke-width="1.1"/>
+  <polyline points="389.7,377.0 478.0,428.0 566.3,377.0" fill="none" stroke="#8ecae6" stroke-opacity="0.55" stroke-width="1.25"/>
+  <line x1="478.0" y1="428.0" x2="478.0" y2="438.0" stroke="#8ecae6" stroke-opacity="0.21" stroke-width="1.0"/>
+</g>
+<g opacity="0.94">
+  <polygon points="405.3,358.0 478.0,400.0 478.0,413.0 405.3,371.0" fill="url(#slateLeft)"/>
+  <polygon points="550.7,358.0 478.0,400.0 478.0,413.0 550.7,371.0" fill="url(#slateRight)"/>
+  <polygon points="478.0,316.0 550.7,358.0 478.0,400.0 405.3,358.0" fill="url(#slateTop)"/>
+  <polyline points="405.3,358.0 478.0,316.0 550.7,358.0" fill="none" stroke="#94a3b8" stroke-opacity="0.55" stroke-width="1.1"/>
+  <polyline points="405.3,358.0 478.0,400.0 550.7,358.0" fill="none" stroke="#94a3b8" stroke-opacity="0.80" stroke-width="1.25"/>
+  <line x1="478.0" y1="400.0" x2="478.0" y2="413.0" stroke="#94a3b8" stroke-opacity="0.39" stroke-width="1.0"/>
+</g>
+<g opacity="0.94">
+  <polygon points="405.3,340.0 478.0,382.0 478.0,395.0 405.3,353.0" fill="url(#amberLeft)"/>
+  <polygon points="550.7,340.0 478.0,382.0 478.0,395.0 550.7,353.0" fill="url(#amberRight)"/>
+  <polygon points="478.0,298.0 550.7,340.0 478.0,382.0 405.3,340.0" fill="url(#amberTop)"/>
+  <polyline points="405.3,340.0 478.0,298.0 550.7,340.0" fill="none" stroke="#fed7aa" stroke-opacity="0.55" stroke-width="1.1"/>
+  <polyline points="405.3,340.0 478.0,382.0 550.7,340.0" fill="none" stroke="#fed7aa" stroke-opacity="0.80" stroke-width="1.25"/>
+  <line x1="478.0" y1="382.0" x2="478.0" y2="395.0" stroke="#fed7aa" stroke-opacity="0.39" stroke-width="1.0"/>
+</g>
+<g opacity="0.94">
+  <polygon points="405.3,322.0 478.0,364.0 478.0,377.0 405.3,335.0" fill="url(#jadeLeft)"/>
+  <polygon points="550.7,322.0 478.0,364.0 478.0,377.0 550.7,335.0" fill="url(#jadeRight)"/>
+  <polygon points="478.0,280.0 550.7,322.0 478.0,364.0 405.3,322.0" fill="url(#jadeTop)"/>
+  <polyline points="405.3,322.0 478.0,280.0 550.7,322.0" fill="none" stroke="#bbf7d0" stroke-opacity="0.55" stroke-width="1.1"/>
+  <polyline points="405.3,322.0 478.0,364.0 550.7,322.0" fill="none" stroke="#bbf7d0" stroke-opacity="0.80" stroke-width="1.25"/>
+  <line x1="478.0" y1="364.0" x2="478.0" y2="377.0" stroke="#bbf7d0" stroke-opacity="0.39" stroke-width="1.0"/>
+</g>
+<g opacity="0.94">
+  <polygon points="405.3,304.0 478.0,346.0 478.0,359.0 405.3,317.0" fill="url(#sapphireLeft)"/>
+  <polygon points="550.7,304.0 478.0,346.0 478.0,359.0 550.7,317.0" fill="url(#sapphireRight)"/>
+  <polygon points="478.0,262.0 550.7,304.0 478.0,346.0 405.3,304.0" fill="url(#sapphireTop)"/>
+  <polyline points="405.3,304.0 478.0,262.0 550.7,304.0" fill="none" stroke="#bae6fd" stroke-opacity="0.55" stroke-width="1.1"/>
+  <polyline points="405.3,304.0 478.0,346.0 550.7,304.0" fill="none" stroke="#bae6fd" stroke-opacity="0.80" stroke-width="1.25"/>
+  <line x1="478.0" y1="346.0" x2="478.0" y2="359.0" stroke="#bae6fd" stroke-opacity="0.39" stroke-width="1.0"/>
+</g>
+<g opacity="0.94">
+  <polygon points="405.3,286.0 478.0,328.0 478.0,341.0 405.3,299.0" fill="url(#sapphireLeft)"/>
+  <polygon points="550.7,286.0 478.0,328.0 478.0,341.0 550.7,299.0" fill="url(#sapphireRight)"/>
+  <polygon points="478.0,244.0 550.7,286.0 478.0,328.0 405.3,286.0" fill="url(#sapphireTop)"/>
+  <polyline points="405.3,286.0 478.0,244.0 550.7,286.0" fill="none" stroke="#e0f2fe" stroke-opacity="0.55" stroke-width="1.1"/>
+  <polyline points="405.3,286.0 478.0,328.0 550.7,286.0" fill="none" stroke="#e0f2fe" stroke-opacity="0.80" stroke-width="1.25"/>
+  <line x1="478.0" y1="328.0" x2="478.0" y2="341.0" stroke="#e0f2fe" stroke-opacity="0.39" stroke-width="1.0"/>
+</g>
+<g opacity="0.94">
+  <polygon points="405.3,266.0 478.0,308.0 478.0,323.0 405.3,281.0" fill="url(#brassLeft)"/>
+  <polygon points="550.7,266.0 478.0,308.0 478.0,323.0 550.7,281.0" fill="url(#brassRight)"/>
+  <polygon points="478.0,224.0 550.7,266.0 478.0,308.0 405.3,266.0" fill="url(#brassTop)"/>
+  <polyline points="405.3,266.0 478.0,224.0 550.7,266.0" fill="none" stroke="#fef3c7" stroke-opacity="0.55" stroke-width="1.1"/>
+  <polyline points="405.3,266.0 478.0,308.0 550.7,266.0" fill="none" stroke="#fef3c7" stroke-opacity="0.80" stroke-width="1.25"/>
+  <line x1="478.0" y1="308.0" x2="478.0" y2="323.0" stroke="#fef3c7" stroke-opacity="0.39" stroke-width="1.0"/>
+</g>
+
+    <text x="478" y="132" text-anchor="middle" font-family="'SF Mono', ui-monospace, monospace" font-size="11" font-weight="700" fill="#8ecae6" letter-spacing="1.4">02 · LEAN 4.37.1 MODULES</text>
+    <text x="478" y="152" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#e0f2fe">19 Files · 14,285 LOC</text>
+    <g transform="translate(348, 476)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#9fb3c8">
+      <circle cx="8" cy="-4" r="3.5" fill="#f2c57c"/><text x="20" y="0"><tspan fill="#f6e3bf" font-weight="600">Part 1</tspan> (Foundations, Oral, Sinai) · 133</text>
+      <circle cx="8" cy="18" r="3.5" fill="#5da9cc"/><text x="20" y="22"><tspan fill="#cdebf7" font-weight="600">Part 2 + Appendix</tspan> · 139</text>
+      <circle cx="8" cy="40" r="3.5" fill="#6ee7b7"/><text x="20" y="44"><tspan fill="#dcfce7" font-weight="600">3 Full Sugyot</tspan> (BK 25a, BM 59b, Yoma) · 76</text>
+      <circle cx="8" cy="62" r="3.5" fill="#f4a261"/><text x="20" y="66"><tspan fill="#fed7aa" font-weight="600">Rambam, Ethics, Bayes, 271</tspan> · 177</text>
+    </g>
+
+<polygon points="800.0,332.0 903.9,392.0 812.1,445.0 708.2,385.0" fill="#000000" fill-opacity="0.52" filter="url(#aoBlur)"/>
+<g>
+  <polygon points="708.2,369.0 812.1,429.0 812.1,439.0 708.2,379.0" fill="url(#slateLeft)"/>
+  <polygon points="903.9,376.0 812.1,429.0 812.1,439.0 903.9,386.0" fill="url(#slateRight)"/>
+  <polygon points="800.0,316.0 903.9,376.0 812.1,429.0 708.2,369.0" fill="url(#slateTop)"/>
+  <polyline points="708.2,369.0 800.0,316.0 903.9,376.0" fill="none" stroke="#b5d99c" stroke-opacity="0.30" stroke-width="1.1"/>
+  <polyline points="708.2,369.0 812.1,429.0 903.9,376.0" fill="none" stroke="#b5d99c" stroke-opacity="0.55" stroke-width="1.25"/>
+  <line x1="812.1" y1="429.0" x2="812.1" y2="439.0" stroke="#b5d99c" stroke-opacity="0.21" stroke-width="1.0"/>
+</g>
+<g>
+  <polygon points="746.3,263.0 761.9,272.0 761.9,366.0 746.3,357.0" fill="url(#jadeLeft)"/>
+  <polygon points="800.0,250.0 761.9,272.0 761.9,366.0 800.0,344.0" fill="url(#jadeRight)"/>
+  <polygon points="784.4,241.0 800.0,250.0 761.9,272.0 746.3,263.0" fill="url(#jadeTop)"/>
+  <polyline points="746.3,263.0 784.4,241.0 800.0,250.0" fill="none" stroke="#bbf7d0" stroke-opacity="0.55" stroke-width="1.1"/>
+  <polyline points="746.3,263.0 761.9,272.0 800.0,250.0" fill="none" stroke="#bbf7d0" stroke-opacity="0.80" stroke-width="1.25"/>
+  <line x1="761.9" y1="272.0" x2="761.9" y2="366.0" stroke="#bbf7d0" stroke-opacity="0.39" stroke-width="1.0"/>
+</g>
+    <text x="773.2" y="236.5" text-anchor="middle" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#bbf7d0">26</text>
+<g>
+  <polygon points="767.1,279.0 782.7,288.0 782.7,378.0 767.1,369.0" fill="url(#sapphireLeft)"/>
+  <polygon points="820.8,266.0 782.7,288.0 782.7,378.0 820.8,356.0" fill="url(#sapphireRight)"/>
+  <polygon points="805.2,257.0 820.8,266.0 782.7,288.0 767.1,279.0" fill="url(#sapphireTop)"/>
+  <polyline points="767.1,279.0 805.2,257.0 820.8,266.0" fill="none" stroke="#bae6fd" stroke-opacity="0.55" stroke-width="1.1"/>
+  <polyline points="767.1,279.0 782.7,288.0 820.8,266.0" fill="none" stroke="#bae6fd" stroke-opacity="0.80" stroke-width="1.25"/>
+  <line x1="782.7" y1="288.0" x2="782.7" y2="378.0" stroke="#bae6fd" stroke-opacity="0.39" stroke-width="1.0"/>
+</g>
+    <text x="793.9" y="252.5" text-anchor="middle" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#bae6fd">25</text>
+<g>
+  <polygon points="787.9,295.0 803.5,304.0 803.5,390.0 787.9,381.0" fill="url(#brassLeft)"/>
+  <polygon points="841.6,282.0 803.5,304.0 803.5,390.0 841.6,368.0" fill="url(#brassRight)"/>
+  <polygon points="826.0,273.0 841.6,282.0 803.5,304.0 787.9,295.0" fill="url(#brassTop)"/>
+  <polyline points="787.9,295.0 826.0,273.0 841.6,282.0" fill="none" stroke="#fef3c7" stroke-opacity="0.55" stroke-width="1.1"/>
+  <polyline points="787.9,295.0 803.5,304.0 841.6,282.0" fill="none" stroke="#fef3c7" stroke-opacity="0.80" stroke-width="1.25"/>
+  <line x1="803.5" y1="304.0" x2="803.5" y2="390.0" stroke="#fef3c7" stroke-opacity="0.39" stroke-width="1.0"/>
+</g>
+    <text x="814.7" y="268.5" text-anchor="middle" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#fef3c7">24</text>
+<g>
+  <polygon points="808.7,351.0 824.2,360.0 824.2,402.0 808.7,393.0" fill="url(#amberLeft)"/>
+  <polygon points="862.4,338.0 824.2,360.0 824.2,402.0 862.4,380.0" fill="url(#amberRight)"/>
+  <polygon points="846.8,329.0 862.4,338.0 824.2,360.0 808.7,351.0" fill="url(#amberTop)"/>
+  <polyline points="808.7,351.0 846.8,329.0 862.4,338.0" fill="none" stroke="#fed7aa" stroke-opacity="0.55" stroke-width="1.1"/>
+  <polyline points="808.7,351.0 824.2,360.0 862.4,338.0" fill="none" stroke="#fed7aa" stroke-opacity="0.80" stroke-width="1.25"/>
+  <line x1="824.2" y1="360.0" x2="824.2" y2="402.0" stroke="#fed7aa" stroke-opacity="0.39" stroke-width="1.0"/>
+</g>
+    <text x="835.5" y="324.5" text-anchor="middle" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#fed7aa">11</text>
+<g>
+  <polygon points="829.4,377.0 845.0,386.0 845.0,414.0 829.4,405.0" fill="url(#slateLeft)"/>
+  <polygon points="883.1,364.0 845.0,386.0 845.0,414.0 883.1,392.0" fill="url(#slateRight)"/>
+  <polygon points="867.5,355.0 883.1,364.0 845.0,386.0 829.4,377.0" fill="url(#slateTop)"/>
+  <polyline points="829.4,377.0 867.5,355.0 883.1,364.0" fill="none" stroke="#cbd5e1" stroke-opacity="0.55" stroke-width="1.1"/>
+  <polyline points="829.4,377.0 845.0,386.0 883.1,364.0" fill="none" stroke="#cbd5e1" stroke-opacity="0.80" stroke-width="1.25"/>
+  <line x1="845.0" y1="386.0" x2="845.0" y2="414.0" stroke="#cbd5e1" stroke-opacity="0.39" stroke-width="1.0"/>
+</g>
+    <text x="856.3" y="350.5" text-anchor="middle" font-family="'SF Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#cbd5e1">7</text>
+
+    <text x="800" y="132" text-anchor="middle" font-family="'SF Mono', ui-monospace, monospace" font-size="11" font-weight="700" fill="#b5d99c" letter-spacing="1.4">03 · EPISTEMIC KERNEL</text>
+    <text x="800" y="152" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#dcfce7">93 Entries · 301 Citations</text>
+    <g transform="translate(684, 476)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#9fb3c8">
+      <circle cx="8" cy="-4" r="3.5" fill="#6ee7b7"/><text x="20" y="0"><tspan fill="#dcfce7" font-weight="600">Deductive</tspan> 26 · <tspan fill="#cdebf7" font-weight="600">Halakhic</tspan> 25</text>
+      <circle cx="8" cy="18" r="3.5" fill="#f2c57c"/><text x="20" y="22"><tspan fill="#f6e3bf" font-weight="600">Ethical</tspan> 24 · <tspan fill="#fed7aa" font-weight="600">Empirical</tspan> 11</text>
+      <circle cx="8" cy="40" r="3.5" fill="#94a3b8"/><text x="20" y="44"><tspan fill="#e2e8f0" font-weight="600">Interpretive</tspan> 7 (PaRDeS / Clocks)</text>
+      <circle cx="8" cy="62" r="3.5" fill="#b5d99c"/><text x="20" y="66"><tspan fill="#dcf0ce" font-weight="600">Machloket</tspan> · Side-by-side readings</text>
+    </g>
+
+<polygon points="1106.0,342.0 1185.7,388.0 1106.0,434.0 1026.3,388.0" fill="#000000" fill-opacity="0.52" filter="url(#aoBlur)"/>
+<g>
+  <polygon points="1026.3,370.0 1106.0,416.0 1106.0,428.0 1026.3,382.0" fill="url(#slateLeft)"/>
+  <polygon points="1185.7,370.0 1106.0,416.0 1106.0,428.0 1185.7,382.0" fill="url(#slateRight)"/>
+  <polygon points="1106.0,324.0 1185.7,370.0 1106.0,416.0 1026.3,370.0" fill="url(#slateTop)"/>
+  <polyline points="1026.3,370.0 1106.0,324.0 1185.7,370.0" fill="none" stroke="#6ee7b7" stroke-opacity="0.45" stroke-width="1.1"/>
+  <polyline points="1026.3,370.0 1106.0,416.0 1185.7,370.0" fill="none" stroke="#6ee7b7" stroke-opacity="0.70" stroke-width="1.25"/>
+  <line x1="1106.0" y1="416.0" x2="1106.0" y2="428.0" stroke="#6ee7b7" stroke-opacity="0.32" stroke-width="1.0"/>
+</g>
+    <ellipse cx="1106.0" cy="370.0" rx="42" ry="22" fill="url(#emeraldGlow)"><animate attributeName="rx" values="36;45;36" dur="4s" repeatCount="indefinite"/></ellipse>
+
     <g filter="url(#softGlow)">
-      <circle r="3.4" fill="#f2c57c"><animateMotion dur="2.6s" repeatCount="indefinite" path="M 278 165 C 312 165, 312 155, 344 155"/></circle>
-      <circle r="3.4" fill="#8ecae6"><animateMotion dur="2.9s" begin="0.5s" repeatCount="indefinite" path="M 278 245 C 312 245, 312 240, 344 240"/></circle>
-      <circle r="3.4" fill="#b5d99c"><animateMotion dur="2.7s" begin="1.0s" repeatCount="indefinite" path="M 278 325 C 312 325, 312 330, 344 330"/></circle>
-      <circle r="3.4" fill="#f4a261"><animateMotion dur="3.1s" begin="1.4s" repeatCount="indefinite" path="M 278 405 C 312 405, 312 420, 344 420"/></circle>
-
-      <circle r="3.4" fill="#f2c57c"><animateMotion dur="2.8s" begin="0.3s" repeatCount="indefinite" path="M 656 155 C 690 155, 690 215, 722 215"/></circle>
-      <circle r="3.4" fill="#8ecae6"><animateMotion dur="2.6s" begin="0.9s" repeatCount="indefinite" path="M 656 240 C 690 240, 690 265, 722 265"/></circle>
-      <circle r="3.4" fill="#b5d99c"><animateMotion dur="3.0s" begin="1.3s" repeatCount="indefinite" path="M 656 330 C 690 330, 690 325, 722 325"/></circle>
-      <circle r="3.4" fill="#f4a261"><animateMotion dur="2.9s" begin="1.7s" repeatCount="indefinite" path="M 656 420 C 690 420, 690 385, 722 385"/></circle>
-
-      <circle r="4" fill="#7ee0b5"><animateMotion dur="2.0s" repeatCount="indefinite" path="M 944 245 C 974 245, 974 245, 1004 245"/></circle>
-      <circle r="4" fill="#7ee0b5"><animateMotion dur="2.0s" begin="1.0s" repeatCount="indefinite" path="M 944 345 C 974 345, 974 345, 1004 345"/></circle>
+      <animateTransform attributeName="transform" type="translate" values="0,4;0,-8;0,4" dur="4.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+      <polygon points="1106.0,230.0 1060.0,290.0 1102.0,308.0" fill="url(#jadeTop)" fill-opacity="0.92"/>
+      <polygon points="1106.0,230.0 1102.0,308.0 1152.0,288.0" fill="#a7f3d0" fill-opacity="0.88"/>
+      <polygon points="1106.0,346.0 1060.0,290.0 1102.0,308.0" fill="url(#jadeLeft)" fill-opacity="0.94"/>
+      <polygon points="1106.0,346.0 1102.0,308.0 1152.0,288.0" fill="url(#jadeRight)" fill-opacity="0.92"/>
+      <polyline points="1060.0,290.0 1106.0,230.0 1152.0,288.0 1106.0,346.0 1060.0,290.0" fill="none" stroke="#ecfdf5" stroke-opacity="0.7" stroke-width="1.2"/>
+      <polyline points="1060.0,290.0 1102.0,308.0 1152.0,288.0" fill="none" stroke="#fef3c7" stroke-opacity="0.8" stroke-width="1.2"/>
+      <line x1="1106.0" y1="230.0" x2="1102.0" y2="308.0" stroke="#ffffff" stroke-opacity="0.85" stroke-width="1.3"/>
+      <line x1="1102.0" y1="308.0" x2="1106.0" y2="346.0" stroke="#6ee7b7" stroke-opacity="0.75" stroke-width="1.1"/>
+      <ellipse cx="1106.0" cy="290.0" rx="64" ry="20" fill="none" stroke="#f2c57c" stroke-opacity="0.55" stroke-width="1.2" stroke-dasharray="6 4"/>
     </g>
 
-    <!-- COLUMN 1: PRIMARY SOURCES -->
-    <g transform="translate(36, 102)">
-      <text x="0" y="14" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="11" font-weight="700" fill="#f2c57c" letter-spacing="1">1. PRIMARY SOURCES</text>
-
-      <rect x="0" y="28" width="242" height="68" rx="12" fill="#0e2033" stroke="#f2c57c" stroke-opacity="0.45"/>
-      <text x="16" y="54" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#fae2b4">Written Torah (Tanakh)</text>
-      <text x="16" y="76" font-family="'SF Mono', monospace" font-size="11.5" fill="#9fb3c8">25 verbatim passages · Sefaria</text>
-
-      <rect x="0" y="108" width="242" height="68" rx="12" fill="#0e2033" stroke="#8ecae6" stroke-opacity="0.45"/>
-      <text x="16" y="134" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#cdebf7">Mishnah &amp; Bavli Talmud</text>
-      <text x="16" y="156" font-family="'SF Mono', monospace" font-size="11.5" fill="#9fb3c8">10 Avot + 26 Bavli folios</text>
-
-      <rect x="0" y="188" width="242" height="68" rx="12" fill="#0e2033" stroke="#b5d99c" stroke-opacity="0.45"/>
-      <text x="16" y="214" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#dcf0ce">Midrash &amp; Rambam</text>
-      <text x="16" y="236" font-family="'SF Mono', monospace" font-size="11.5" fill="#9fb3c8">2 Midrash + 6 Mishneh Torah</text>
-
-      <rect x="0" y="268" width="242" height="68" rx="12" fill="#0e2033" stroke="#f4a261" stroke-opacity="0.45"/>
-      <text x="16" y="294" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#fbd1b0">The Indisputable Truth</text>
-      <text x="16" y="316" font-family="'SF Mono', monospace" font-size="11.5" fill="#9fb3c8">Book pp. 1–218 · 7 Audit checks</text>
-
-      <rect x="0" y="348" width="242" height="52" rx="10" fill="#0a1826" stroke="#f2c57c" stroke-opacity="0.2"/>
-      <text x="121" y="378" text-anchor="middle" font-family="'SF Mono', monospace" font-size="11.5" fill="#fae2b4">69 Hebrew/Aramaic + EN Texts</text>
+    <text x="1106" y="132" text-anchor="middle" font-family="'SF Mono', ui-monospace, monospace" font-size="11" font-weight="700" fill="#6ee7b7" letter-spacing="1.4">04 · KERNEL VERIFIED</text>
+    <text x="1106" y="152" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#ecfdf5">525 Theorems · QED</text>
+    <g transform="translate(996, 476)" font-family="'SF Mono', ui-monospace, monospace" font-size="11.5" fill="#9fb3c8">
+      <text x="0" y="0" fill="#6ee7b7">✓</text><text x="16" y="0" fill="#e2e8f0">0 sorry / 0 admit</text>
+      <text x="0" y="22" fill="#6ee7b7">✓</text><text x="16" y="22" fill="#e2e8f0">0 custom axioms</text>
+      <text x="0" y="44" fill="#6ee7b7">✓</text><text x="16" y="44" fill="#e2e8f0">0 native_decide</text>
+      <text x="0" y="66" fill="#6ee7b7">✓</text><text x="16" y="66" fill="#e2e8f0">Init core · 0 Mathlib</text>
     </g>
 
-    <!-- COLUMN 2: FORMAL LEAN 4 MODULES -->
-    <g transform="translate(344, 102)">
-      <text x="0" y="14" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="11" font-weight="700" fill="#8ecae6" letter-spacing="1">2. FORMAL LEAN 4.34 MODULES</text>
+    <path d="M 252 296 C 312 272, 342 272, 396 292" fill="none" stroke="#f2c57c" stroke-opacity="0.38" stroke-width="1.6" stroke-dasharray="5 5"/>
+    <circle r="3.6" fill="#f2c57c" filter="url(#softGlow)"><animateMotion dur="2.6s" begin="0s" repeatCount="indefinite" path="M 252 296 C 312 272, 342 272, 396 292"/></circle>
+    <path d="M 564 292 C 625 268, 665 268, 720 296" fill="none" stroke="#8ecae6" stroke-opacity="0.38" stroke-width="1.6" stroke-dasharray="5 5"/>
+    <circle r="3.6" fill="#8ecae6" filter="url(#softGlow)"><animateMotion dur="2.8s" begin="0.7s" repeatCount="indefinite" path="M 564 292 C 625 268, 665 268, 720 296"/></circle>
+    <path d="M 896 296 C 948 266, 985 266, 1036 284" fill="none" stroke="#6ee7b7" stroke-opacity="0.38" stroke-width="1.6" stroke-dasharray="5 5"/>
+    <circle r="3.6" fill="#6ee7b7" filter="url(#softGlow)"><animateMotion dur="2.4s" begin="1.3s" repeatCount="indefinite" path="M 896 296 C 948 266, 985 266, 1036 284"/></circle>
 
-      <rect x="0" y="28" width="312" height="72" rx="12" fill="#10253a" stroke="#f2c57c" stroke-opacity="0.4"/>
-      <text x="16" y="52" font-family="'SF Mono', monospace" font-size="13" font-weight="700" fill="#fae2b4">Part 1 · Foundations, Oral Law &amp; Sinai</text>
-      <text x="16" y="72" font-family="-apple-system, sans-serif" font-size="12" fill="#9fb3c8">Molad (456ms vs NASA) · Fences · Prophecy</text>
-      <text x="296" y="88" text-anchor="end" font-family="'SF Mono', monospace" font-size="11" fill="#7ee0b5">133 theorems</text>
-
-      <rect x="0" y="112" width="312" height="72" rx="12" fill="#10253a" stroke="#8ecae6" stroke-opacity="0.4"/>
-      <text x="16" y="136" font-family="'SF Mono', monospace" font-size="13" font-weight="700" fill="#cdebf7">Part 2 + Appendix · Purpose &amp; Science</text>
-      <text x="16" y="156" font-family="-apple-system, sans-serif" font-size="12" fill="#9fb3c8">Ramchal · Theodicy · 13 Principles · PaRDeS</text>
-      <text x="296" y="172" text-anchor="end" font-family="'SF Mono', monospace" font-size="11" fill="#7ee0b5">139 theorems</text>
-
-      <rect x="0" y="196" width="312" height="72" rx="12" fill="#10253a" stroke="#b5d99c" stroke-opacity="0.4"/>
-      <text x="16" y="220" font-family="'SF Mono', monospace" font-size="13" font-weight="700" fill="#dcf0ce">Sugyot · BK 25a · BM 59b · Yoma 86b</text>
-      <text x="16" y="240" font-family="-apple-system, sans-serif" font-size="12" fill="#9fb3c8">Dayo · Oven of Akhnai · 4-Tier Teshuvah</text>
-      <text x="296" y="256" text-anchor="end" font-family="'SF Mono', monospace" font-size="11" fill="#7ee0b5">76 theorems</text>
-
-      <rect x="0" y="280" width="312" height="72" rx="12" fill="#10253a" stroke="#f4a261" stroke-opacity="0.4"/>
-      <text x="16" y="304" font-family="'SF Mono', monospace" font-size="13" font-weight="700" fill="#fbd1b0">Philosophy · Rambam · Ethics · Bayes</text>
-      <text x="16" y="324" font-family="-apple-system, sans-serif" font-size="12" fill="#9fb3c8">26 Props · Tzelem Elokim · Cromwell Rule</text>
-      <text x="296" y="340" text-anchor="end" font-family="'SF Mono', monospace" font-size="11" fill="#7ee0b5">124 theorems</text>
-
-      <rect x="0" y="364" width="312" height="36" rx="10" fill="#0a1826" stroke="#8ecae6" stroke-opacity="0.3"/>
-      <text x="156" y="387" text-anchor="middle" font-family="'SF Mono', monospace" font-size="11.5" fill="#cdebf7">+ Primary (29) + Core (24) = 525 QED</text>
-    </g>
-
-    <!-- COLUMN 3: EPISTEMIC KERNEL -->
-    <g transform="translate(722, 102)">
-      <text x="0" y="14" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="11" font-weight="700" fill="#b5d99c" letter-spacing="1">3. EPISTEMIC KERNEL</text>
-
-      <rect x="0" y="28" width="222" height="372" rx="14" fill="#0c1d2e" stroke="#b5d99c" stroke-opacity="0.4"/>
-      <text x="18" y="56" font-family="'SF Mono', monospace" font-size="13" font-weight="700" fill="#fae2b4">TorahAxioms.Kernel</text>
-      <text x="18" y="75" font-family="-apple-system, sans-serif" font-size="11.5" fill="#9fb3c8">93 catalog entries · 301 cites</text>
-      <line x1="18" y1="88" x2="204" y2="88" stroke="#b5d99c" stroke-opacity="0.22"/>
-
-      <!-- Epistemic Tier Bars -->
-      <g transform="translate(18, 106)" font-family="'SF Mono', monospace" font-size="11">
-        <text x="0" y="0" fill="#7ee0b5">deductive</text>
-        <text x="186" y="0" text-anchor="end" fill="#7ee0b5">26</text>
-        <rect x="0" y="8" width="186" height="8" rx="4" fill="#163047"/>
-        <rect x="0" y="8" width="166" height="8" rx="4" fill="#7ee0b5">
-          <animate attributeName="width" values="0;166" dur="1.2s" fill="freeze"/>
-        </rect>
-
-        <text x="0" y="38" fill="#8ecae6">halakhic</text>
-        <text x="186" y="38" text-anchor="end" fill="#8ecae6">25</text>
-        <rect x="0" y="46" width="186" height="8" rx="4" fill="#163047"/>
-        <rect x="0" y="46" width="160" height="8" rx="4" fill="#8ecae6">
-          <animate attributeName="width" values="0;160" dur="1.3s" fill="freeze"/>
-        </rect>
-
-        <text x="0" y="76" fill="#f2c57c">ethical</text>
-        <text x="186" y="76" text-anchor="end" fill="#f2c57c">24</text>
-        <rect x="0" y="84" width="186" height="8" rx="4" fill="#163047"/>
-        <rect x="0" y="84" width="154" height="8" rx="4" fill="#f2c57c">
-          <animate attributeName="width" values="0;154" dur="1.4s" fill="freeze"/>
-        </rect>
-
-        <text x="0" y="114" fill="#f4a261">empirical</text>
-        <text x="186" y="114" text-anchor="end" fill="#f4a261">11</text>
-        <rect x="0" y="122" width="186" height="8" rx="4" fill="#163047"/>
-        <rect x="0" y="122" width="76" height="8" rx="4" fill="#f4a261">
-          <animate attributeName="width" values="0;76" dur="1.5s" fill="freeze"/>
-        </rect>
-
-        <text x="0" y="152" fill="#b5d99c">interpretive</text>
-        <text x="186" y="152" text-anchor="end" fill="#b5d99c">7</text>
-        <rect x="0" y="160" width="186" height="8" rx="4" fill="#163047"/>
-        <rect x="0" y="160" width="52" height="8" rx="4" fill="#b5d99c">
-          <animate attributeName="width" values="0;52" dur="1.6s" fill="freeze"/>
-        </rect>
-      </g>
-
-      <!-- Machloket Box -->
-      <rect x="16" y="294" width="190" height="90" rx="10" fill="#10253a" stroke="#f2c57c" stroke-opacity="0.35"/>
-      <text x="28" y="317" font-family="'SF Mono', monospace" font-size="11.5" font-weight="700" fill="#fae2b4">Machloket α</text>
-      <text x="28" y="336" font-family="-apple-system, sans-serif" font-size="11" fill="#9fb3c8">Holds classical readings</text>
-      <text x="28" y="352" font-family="-apple-system, sans-serif" font-size="11" fill="#9fb3c8">side-by-side without</text>
-      <text x="28" y="368" font-family="-apple-system, sans-serif" font-size="11" fill="#9fb3c8">flattening disagreement.</text>
-    </g>
-
-    <!-- COLUMN 4: LEAN 4 KERNEL AUDIT -->
-    <g transform="translate(1004, 102)">
-      <text x="0" y="14" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="11" font-weight="700" fill="#7ee0b5" letter-spacing="1">4. KERNEL AUDIT</text>
-
-      <rect x="0" y="28" width="240" height="372" rx="14" fill="#071821" stroke="#7ee0b5" stroke-opacity="0.55" stroke-width="1.4"/>
-      <circle cx="20" cy="50" r="5" fill="#7ee0b5">
-        <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
-      </circle>
-      <text x="34" y="54" font-family="'SF Mono', monospace" font-size="12.5" font-weight="700" fill="#7ee0b5">ALL CHECKS PASSED</text>
-      <line x1="16" y1="68" x2="224" y2="68" stroke="#7ee0b5" stroke-opacity="0.25"/>
-
-      <g transform="translate(16, 94)" font-family="'SF Mono', monospace" font-size="11.5">
-        <text x="0" y="0" fill="#7ee0b5">✓</text><text x="18" y="0" fill="#d6e2f0">lake build (41 jobs)</text>
-        <text x="0" y="32" fill="#7ee0b5">✓</text><text x="18" y="32" fill="#d6e2f0">525 theorems verified</text>
-        <text x="0" y="64" fill="#7ee0b5">✓</text><text x="18" y="64" fill="#d6e2f0">0 sorry / 0 admit</text>
-        <text x="0" y="96" fill="#7ee0b5">✓</text><text x="18" y="96" fill="#d6e2f0">0 custom axioms</text>
-        <text x="0" y="128" fill="#7ee0b5">✓</text><text x="18" y="128" fill="#d6e2f0">0 native_decide</text>
-        <text x="0" y="160" fill="#7ee0b5">✓</text><text x="18" y="160" fill="#d6e2f0">271 mitzvot (171/171)</text>
-        <text x="0" y="192" fill="#7ee0b5">✓</text><text x="18" y="192" fill="#d6e2f0">RH 25a: 456ms vs NASA</text>
-        <text x="0" y="224" fill="#7ee0b5">✓</text><text x="18" y="224" fill="#d6e2f0">Guide II: 26 Props</text>
-      </g>
-
-      <rect x="16" y="340" width="208" height="44" rx="10" fill="#0d2922" stroke="#7ee0b5" stroke-opacity="0.45"/>
-      <text x="120" y="366" text-anchor="middle" font-family="'SF Mono', monospace" font-size="11.5" font-weight="700" fill="#7ee0b5">$ lake env lean Audit.lean</text>
-    </g>
-
-    <!-- Footer note -->
-    <text x="36" y="520" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="11" fill="#7890a8">
-      Core axioms only: [propext, Classical.choice, Quot.sound] · Zero external dependencies · Compiles in ~2 seconds
-    </text>
-    <rect x="0.75" y="0.75" width="1278.5" height="538.5" rx="17.5" fill="none" stroke="#f2c57c" stroke-opacity="0.2" stroke-width="1.5"/>
+    <line x1="44" y1="572" x2="1236" y2="572" stroke="#f2c57c" stroke-opacity="0.14" stroke-width="1"/>
+    <text x="44" y="598" font-family="'SF Mono', ui-monospace, monospace" font-size="11.5" fill="#7c90a8">Trusted axioms only: [propext, Classical.choice, Quot.sound] · Audited by Audit.lean</text>
+    <text x="1236" y="598" text-anchor="end" font-family="'SF Mono', ui-monospace, monospace" font-size="11.5" fill="#f2c57c">Lean 4.37.1 · ~2s clean build</text>
+    <rect x="0.75" y="0.75" width="1278.5" height="618.5" rx="17.5" fill="none" stroke="#f2c57c" stroke-opacity="0.18" stroke-width="1.5"/>
   </g>
 </svg>
