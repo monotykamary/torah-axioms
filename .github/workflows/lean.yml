@@ -1,0 +1,53 @@
+name: Lean 4 Verification & Axiom Audit
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install elan & Lean 4 toolchain
+        run: |
+          curl https://elan.lean-lang.org/elan-init.sh -sSf | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Build all Lean 4 modules
+        run: lake build
+
+      - name: Run axiom audit (#print axioms)
+        run: |
+          lake env lean Audit.lean | tee audit.out
+          if grep -E "sorryAx|ofReduceBool" audit.out; then
+            echo "ERROR: Forbidden axiom detected!"
+            exit 1
+          fi
+
+      - name: Run purity check (zero sorry, custom axiom, native_decide, unsafe)
+        run: |
+          python3 -c '
+          import glob, re, sys
+          files = sorted(glob.glob("TorahAxioms/**/*.lean", recursive=True) + ["TorahAxioms.lean", "Main.lean"])
+          bad = []
+          for f in files:
+              txt = open(f).read()
+              stripped = re.sub(r"/-.*?-/", "", txt, flags=re.S)
+              for i, l in enumerate(stripped.splitlines(), 1):
+                  code = re.sub(r"\"(?:\\.|[^\"\\])*\"", "", l.split("--")[0])
+                  for kw in [r"\bsorry\b", r"^\s*axiom\s+", r"\badmit\b", r"\bunsafe\b", r"\bnative_decide\b"]:
+                      if re.search(kw, code):
+                          bad.append((f, i, l.strip()))
+          if bad:
+              print("PURITY VIOLATIONS:", bad)
+              sys.exit(1)
+          print(f"Purity check passed across {len(files)} Lean files.")
+          '
+
+      - name: Execute CLI summary
+        run: lake exe torah-axioms

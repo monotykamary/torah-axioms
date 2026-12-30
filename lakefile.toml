@@ -1,0 +1,10 @@
+name = "torah-axioms"
+version = "0.1.0"
+defaultTargets = ["TorahAxioms", "torah-axioms"]
+
+[[lean_lib]]
+name = "TorahAxioms"
+
+[[lean_exe]]
+name = "torah-axioms"
+root = "Main"
